@@ -33,3 +33,6 @@ Requiere los identificadores de origen y destino, la ruta base del mapa (.gr y .
 ```bash
 python3 parte-2/parte-2.py 1 309 USA-road-d.BAY solucion.txt
 ```
+
+## Documentación Técnica
+Para profundizar en el diseño de los algoritmos, la justificación del modelado matemático y el análisis exhaustivo de la complejidad y tiempos de ejecución, puedes consultar la [Memoria Técnica del Proyecto](./memoria.pdf).
